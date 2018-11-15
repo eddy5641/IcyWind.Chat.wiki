@@ -23,8 +23,8 @@ namespace IcyWind.Demo.SASL
 }
 ```
 # Using the Auth Class
-Note the name AddSASLAuth is currently misleading, as it actually SETS that to be the only SASL auth method supported
-This means the Auth methods like "PLAIN" will no longer be active
+Note the name AddSASLAuth is currently misleading, as it actually SETS that to be the only SASL auth method supported.
+This means the Auth methods like "PLAIN" will no longer be active. This will be fixed in the future.
 ```cs
 ChatClient xmpp;
 //...
